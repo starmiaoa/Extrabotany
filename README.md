@@ -3,6 +3,7 @@
 
 ## [English](README_en.md)
 [![Crowdin](https://badges.crowdin.net/extrabotany/localized.svg)](https://crowdin.com/project/extrabotany)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 曾经热门的额外植物学Mod在1.20.1回来了！
 
@@ -63,4 +64,8 @@ dependencies {
 }
 ```
 中间您需要填写的版本号可以在[此处](https://maven.lounode.top/#/releases/io/github/lounode/extrabotany/extrabotany-forge)找到。
+
+## 开源协议 / License
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）。上游 `Lounode/Extrabotany` 原始代码部分继续保留其原 MIT License 声明，详见 [LICENSE](LICENSE)。
 
