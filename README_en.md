@@ -1,6 +1,7 @@
 ![](web/img/logo.png)
 # ExtraBotany: Reburn
 [![Crowdin](https://badges.crowdin.net/extrabotany/localized.svg)](https://crowdin.com/project/extrabotany)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 Popular botania addon comes back on 1.20.1!
 
@@ -65,3 +66,7 @@ dependencies {
 }
 ```
 You can find the version number to fill in [here](https://maven.lounode.top/#/releases/io/github/lounode/extrabotany/extrabotany-forge).
+
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`). Original upstream portions from `Lounode/Extrabotany` retain their original MIT License notice; see [LICENSE](LICENSE) for full details.
